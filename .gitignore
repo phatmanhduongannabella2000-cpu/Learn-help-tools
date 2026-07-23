@@ -1,0 +1,5 @@
+.idea
+.venv
+todo-learn.txt
+todo-learn-*.txt
+learn-*.txt
